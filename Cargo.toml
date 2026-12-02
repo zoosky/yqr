@@ -202,7 +202,7 @@ indexmap = "2"
 # `ValidationErrorKind::RegexEngineFailure`, is a kind yqr never matches.
 # 0.63.2 (b041) names every unexpected key under an `additionalProperties:
 # false` with no `properties` or `patternProperties` beside it.
-jsonschema = { version = "0.63.2", default-features = false, optional = true }
+jsonschema = { version = "0.64.0", default-features = false, optional = true }
 # The instance model `jsonschema` validates; yqr's `Value` is converted
 # into it (and never out of it) in src/validate/schema.rs.
 serde_json = { version = "1", optional = true }
