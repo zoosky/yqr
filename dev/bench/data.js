@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797262493136,
+  "lastUpdate": 1797262914510,
   "repoUrl": "https://github.com/zoosky/yqr",
   "entries": {
     "Benchmark": [
@@ -4787,6 +4787,48 @@ window.BENCHMARK_DATA = {
             "name": "eval_str/iterate_100",
             "value": 220247,
             "range": "± 2526",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "127824+zoosky@users.noreply.github.com",
+            "name": "Zoo Sky",
+            "username": "zoosky"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b58e87efd6e5608d7974139b1db11352aa2c8b06",
+          "message": "fix(deps): leave the serde_json advisories and yanked crates for 0.15.2 (#228)\n\nThe lockfile moves serde_json from 1.0.154, which has RUSTSEC-2026-0649,\nRUSTSEC-2026-0650 and RUSTSEC-2026-0659, to 1.0.157. It also leaves the\nyanked serde, serde_core and serde_derive 1.0.229 and pin-project-lite\n0.2.17. The schema feature requires serde_json 1.0.157, so a dependent\ncannot resolve an older one.\n\nThe changelog gets the [Unreleased] entries of 0.15.2: noyalib 0.0.65\npoints the error of a raw control character at the character.",
+          "timestamp": "2026-12-14T16:39:52+01:00",
+          "tree_id": "a8d317b149a3fca413a1d194ab4cf337ccefdb46",
+          "url": "https://github.com/zoosky/yqr/commit/b58e87efd6e5608d7974139b1db11352aa2c8b06"
+        },
+        "date": 1797262912650,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "parse/nested_path",
+            "value": 593,
+            "range": "± 3",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "eval_str/field_access",
+            "value": 6000,
+            "range": "± 38",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "eval_str/iterate_100",
+            "value": 288335,
+            "range": "± 4586",
             "unit": "ns/iter"
           }
         ]
