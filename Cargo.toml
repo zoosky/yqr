@@ -204,8 +204,10 @@ indexmap = "2"
 # false` with no `properties` or `patternProperties` beside it.
 jsonschema = { version = "0.63.2", default-features = false, optional = true }
 # The instance model `jsonschema` validates; yqr's `Value` is converted
-# into it (and never out of it) in src/validate/schema.rs.
-serde_json = { version = "1", optional = true }
+# into it (and never out of it) in src/validate/schema.rs. 1.0.157 is the
+# first version without RUSTSEC-2026-0649, -0650 and -0659, so a project
+# that depends on yqr cannot resolve an older one.
+serde_json = { version = "1.0.157", optional = true }
 # Serialize derives for diagnostics and filter errors (the `serde` feature).
 serde = { version = "1", features = ["derive"], optional = true }
 

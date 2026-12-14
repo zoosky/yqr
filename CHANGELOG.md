@@ -6,6 +6,29 @@ All notable changes to `yqr` are documented here. The format is based on
 
 ## [Unreleased]
 
+A dependency release. yqr moves to noyalib 0.0.65, whose error for a raw
+control character points at the character. The release binaries also
+leave three serde_json advisories and four yanked crates behind. The
+filter language, the CLI, and the library API are unchanged.
+
+### Changed
+
+- **noyalib 0.0.65.** The error for a raw control or non-printable
+  character in a plain, single-quoted, or block scalar now points at the
+  character. Before, it pointed at the start of the next line. In a
+  comment, it points at the character, not at the start of the comment.
+  The text of each error is unchanged, and so are noyalib's Rust 1.89
+  minimum and default Cargo features.
+
+### Security
+
+- **serde_json 1.0.157.** The lockfile moves from serde_json 1.0.154,
+  which has RUSTSEC-2026-0649, RUSTSEC-2026-0650, and RUSTSEC-2026-0659.
+  The `schema` feature now requires 1.0.157, so a project that depends on
+  yqr cannot resolve an older version. The lockfile also leaves the yanked
+  serde, serde_core, and serde_derive 1.0.229 (now 1.0.230) and
+  pin-project-lite 0.2.17 (now 0.2.19).
+
 ## [0.15.1] - 2026-11-26
 
 A fix release for `validate --schema`. Two messages now say what
