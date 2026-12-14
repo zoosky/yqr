@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797262914510,
+  "lastUpdate": 1797263180944,
   "repoUrl": "https://github.com/zoosky/yqr",
   "entries": {
     "Benchmark": [
@@ -4829,6 +4829,48 @@ window.BENCHMARK_DATA = {
             "name": "eval_str/iterate_100",
             "value": 288335,
             "range": "± 4586",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "127824+zoosky@users.noreply.github.com",
+            "name": "Zoo Sky",
+            "username": "zoosky"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "3b898ae4347db1fcd9d0650d8840d525433f54ee",
+          "message": "chore: release v0.15.2 (#229)",
+          "timestamp": "2026-12-14T16:44:36+01:00",
+          "tree_id": "95dce78474c86c9c3f47e1ef3de9df0399d9d5b5",
+          "url": "https://github.com/zoosky/yqr/commit/3b898ae4347db1fcd9d0650d8840d525433f54ee"
+        },
+        "date": 1797263178910,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "parse/nested_path",
+            "value": 580,
+            "range": "± 20",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "eval_str/field_access",
+            "value": 6188,
+            "range": "± 218",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "eval_str/iterate_100",
+            "value": 291617,
+            "range": "± 7089",
             "unit": "ns/iter"
           }
         ]
