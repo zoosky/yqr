@@ -184,7 +184,7 @@ clap = { version = "4.6.1", features = ["derive"], optional = true }
 # Each pin and what it bought is in features f013-f029, f031, f034-f035,
 # f037, f043, f045, f051 and f052, and in b040; see research r002 and the
 # bug specs. 0.0.64 has no spec: it moves nothing yqr pins.
-noyalib = "0.0.64"
+noyalib = "0.0.65"
 # Backs `value::Mapping` — an insertion-ordered, `Value`-keyed map (the same
 # shape yqr's evaluator has always used). noyalib already depends on indexmap.
 indexmap = "2"
