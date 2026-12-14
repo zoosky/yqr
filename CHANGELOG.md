@@ -6,6 +6,8 @@ All notable changes to `yqr` are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.15.2] - 2026-12-14
+
 A dependency release. yqr moves to noyalib 0.0.65, whose error for a raw
 control character points at the character. The release binaries also
 leave three serde_json advisories and four yanked crates behind. The
